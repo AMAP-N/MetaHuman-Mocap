@@ -1,0 +1,61 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0.0",
+  "FriendlyName": "MetaHuman-Mocap",
+  "Description": "Standalone MetaHuman Animator video ingest and markerless motion capture plugin.",
+  "Category": "Animation",
+  "CreatedBy": "派戸",
+  "CreatedByURL": "",
+  "DocsURL": "",
+  "MarketplaceURL": "",
+  "SupportURL": "",
+  "EngineVersion": "5.8.0",
+  "CanContainContent": true,
+  "Modules": [
+    {
+      "Name": "MetaHumanMocap",
+      "Type": "Editor",
+      "LoadingPhase": "PostEngineInit",
+      "PlatformAllowList": [
+        "Win64"
+      ]
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "ElectraCodecs",
+      "Enabled": true
+    },
+    {
+      "Name": "AV1DecoderElectra",
+      "Enabled": true
+    },
+    {
+      "Name": "VPxDecoderElectra",
+      "Enabled": true
+    },
+    {
+      "Name": "OpusDecoderElectra",
+      "Enabled": true
+    },
+    {
+      "Name": "IKRig",
+      "Enabled": true
+    },
+    {
+      "Name": "EditorScriptingUtilities",
+      "Enabled": true
+    },
+    {
+      "Name": "MetaHuman",
+      "Enabled": true,
+      "Optional": true
+    },
+    {
+      "Name": "ImgMedia",
+      "Enabled": true,
+      "Optional": true
+    }
+  ]
+}

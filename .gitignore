@@ -1,0 +1,12 @@
+Intermediate/
+Saved/
+DerivedDataCache/
+*.pdb
+*.target
+*.suo
+*.user
+*.log
+.vs/
+.idea/
+Thumbs.db
+.DS_Store
